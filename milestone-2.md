@@ -1,3 +1,3 @@
-[https://mail.google.com/mail/u/0/#inbox/15a14fc8c478aed6](draft)
+![](file:///C:/Users/Student/Downloads/IMG_4792.webp)
 
 created a draft, might make some modifications as the week goes by
