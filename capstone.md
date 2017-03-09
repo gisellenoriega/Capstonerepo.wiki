@@ -13,3 +13,5 @@ started layout for website (not exactly what we pictured, still working on it)
 3/8 typed up About Us
 
 3/9 
+
+[file:///C:/Users/Student/Documents/GitHub/Capstonerepo/index.html#](file:///C:/Users/Student/Documents/GitHub/Capstonerepo/index.html#)
