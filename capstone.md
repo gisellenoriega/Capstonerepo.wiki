@@ -22,3 +22,5 @@ started layout for website (not exactly what we pictured, still working on it)
 
 4/13 still attempting to add smooth scrolling
 
+4/13 trying to make navbar stay on page as you scroll down
+
