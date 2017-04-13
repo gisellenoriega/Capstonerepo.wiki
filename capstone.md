@@ -15,3 +15,5 @@ started layout for website (not exactly what we pictured, still working on it)
 3/9 
 
 4/7 made website on one page, added links that work going to different sections of the page
+
+4/12 tried to add smooth scrolling, didn't work
